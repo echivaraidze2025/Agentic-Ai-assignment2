@@ -1,0 +1,23 @@
+{
+  "pod_name": "payment-service-6d4b5f8d6f-wx72m",
+  "namespace": "production",
+  "phase": "Running",
+  "container_status": {
+    "state": "waiting",
+    "reason": "CrashLoopBackOff",
+    "restart_count": 7,
+    "last_state": {
+      "terminated_reason": "Error",
+      "exit_code": 1
+    }
+  },
+  "events": [
+    "Back-off restarting failed container",
+    "Readiness probe failed: Get http://10.42.1.14:8080/health: connection refused"
+  ],
+  "logs_excerpt": [
+    "Starting payment service...",
+    "ConfigurationError: PAYMENT_PROVIDER_API_KEY is missing",
+    "Service startup aborted"
+  ]
+}
